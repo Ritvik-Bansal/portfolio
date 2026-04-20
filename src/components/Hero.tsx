@@ -1,6 +1,6 @@
 import { profile } from "../data/site";
 
-const HERO_PHOTO = "/images/projects/self.JPG";
+const HERO_PHOTO = `${import.meta.env.BASE_URL}images/projects/self.JPG`;
 
 function HeroPhoto({ className }: { className?: string }) {
   return (

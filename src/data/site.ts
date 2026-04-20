@@ -19,6 +19,8 @@ export type PressLink = {
   href: string;
 };
 
+const baseUrl = import.meta.env.BASE_URL;
+
 export const profile = {
   name: "Ritvik Bansal",
   location: "Bothell, WA",
@@ -47,7 +49,7 @@ export const projects: Project[] = [
     tags: ["Flutter", "Nonprofit", "Firebase", "Team lead"],
     category: "product",
     featured: true,
-    image: "/images/projects/pathpal.png",
+    image: `${baseUrl}images/projects/pathpal.png`,
     stats: ["1,450+ users", "7+ countries", "24.7% iOS conversion (activity list)", "0 crash reports at peak push"],
     links: [
       { label: "pathpal.org", href: "https://pathpal.org/" },
@@ -69,7 +71,7 @@ export const projects: Project[] = [
     tags: ["Computer vision", "Annotation", "AV safety", "Research"],
     category: "research",
     featured: true,
-    image: "/images/projects/pedanalyze.png",
+    image: `${baseUrl}images/projects/pedanalyze.png`,
     stats: ["IEEE IV 2025", "ECCV 2026 submission (first-author contribution)", "Stanford & UCSC collaborators"],
     links: [
       { label: "PedAnalyze (GitHub)", href: "https://github.com/PedSim/pedanalyze-web" },
@@ -94,7 +96,7 @@ export const projects: Project[] = [
     tags: ["YOLOv11", "iOS", "Hardware", "Healthcare"],
     category: "research",
     featured: true,
-    image: "/images/projects/oralytics.png",
+    image: `${baseUrl}images/projects/oralytics.png`,
     stats: ["2,000+ images", "~0.94 mAP", "State fair winner"],
     links: [
       { label: "oralytix.info", href: "https://oralytix.info/" },
@@ -110,7 +112,7 @@ export const projects: Project[] = [
     title: "FitCheck",
     role: "Co-founder · AI/ML + full stack",
     years: "2025 - present",
-    image: "/images/projects/fitcheck.png",
+    image: `${baseUrl}images/projects/fitcheck.png`,
     blurb:
       "Virtual try-on: FastAPI, Supabase, React. First Shopify partner in motion; org repository is private.",
     tags: ["FastAPI", "Supabase", "React", "Commerce"],
@@ -126,7 +128,7 @@ export const projects: Project[] = [
       "Flutter conference and chapter apps for WA FBLA/TSA: maps, schedules, push notifications, and live finalist boards. 1,500+ recurring users; ~2,000 live conference attendees; licensed to WA FBLA for $4,000; scaled programming reach to 2,500+ students with an 11-person build team.",
     tags: ["Flutter", "EdTech", "Events"],
     category: "platform",
-    image: "/images/projects/simplex.png",
+    image: `${baseUrl}images/projects/simplex.png`,
     stats: ["$4,000 license", "2,500+ students reached"],
     links: [{ label: "GitHub", href: "https://github.com/VYalla/Simplex-Chapter-X" }],
   },
@@ -135,7 +137,7 @@ export const projects: Project[] = [
     title: "MIT BWSI Medlytics: Oral Cancer Screening",
     role: "Summer Researcher",
     years: "Jul - Aug 2025",
-    image: "/images/projects/medlytics.png",
+    image: `${baseUrl}images/projects/medlytics.png`,
     blurb:
       "Speech-based screening app: spectrograms/MFCCs + CNNs (ResNet18, ConvNeXt, EfficientNet) on 2,000+ hours of curated audio; best run 98.1% accuracy, 99.5% recall, AUROC 0.99. Mammogram transfer learning ~90% test accuracy. Demo’d for 450+ students and mentors.",
     tags: ["Audio ML", "Clinical AI", "Flutter"],
@@ -149,7 +151,7 @@ export const projects: Project[] = [
     title: "PerioVision",
     role: "Individual research",
     years: "Jan - Apr 2024",
-    image: "/images/projects/periovision.png",
+    image: `${baseUrl}images/projects/periovision.png`,
     blurb:
       "Radiograph-free periodontitis screening from imaging - lightweight CV for mobile deployment. ~90% accuracy, 92% recall, AUROC 0.95 on 1,000+ dental images; 200+ participants for earlier data collection; $500 first place at iStartValley AI competition; IRB/HIPAA-aware pipeline.",
     tags: ["Computer vision", "Healthcare access"],
@@ -166,7 +168,7 @@ export const projects: Project[] = [
     title: "iCode - Python instructor",
     role: "Paid instructor",
     years: "Aug 2023 - Feb 2024",
-    image: "/images/projects/icode.jpeg",
+    image: `${baseUrl}images/projects/icode.jpeg`,
     blurb:
       "Taught Raspberry Pi, data science, AI/ML, and a five-day Roblox coding camp for 7 kids (grades 3–5); 20+ older students across additional cohorts.",
     tags: ["Teaching", "Python"],
@@ -178,7 +180,7 @@ export const projects: Project[] = [
     title: "Travel company careers site",
     role: "Web developer (contract-style)",
     years: "Dec 2023 - Apr 2024",
-    image: "/images/projects/moretravel.png",
+    image: `${baseUrl}images/projects/moretravel.png`,
     blurb:
       "React, Firebase, and HTML/CSS/JS careers site to support recruitment for a local travel company.",
     tags: ["React", "Firebase"],
