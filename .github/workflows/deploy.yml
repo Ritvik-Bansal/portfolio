@@ -20,18 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-
-      - run: npm ci
-      - run: npm run build
-
+      # The portfolio moved to https://ritvik-bansal.vercel.app. Pages now only serves a redirect
+      # (redirect/index.html, plus 404.html so deep links forward too). The old site's source stays
+      # in this repo; restore the build steps from git history to bring it back.
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: redirect
 
   deploy:
     needs: build
